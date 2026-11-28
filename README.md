@@ -66,7 +66,7 @@
 **Research Assistant**, Canterbury Christ Church University
 Testing and usability assessment for a 3D telerehabilitation system. Research data handling, Python-based technical support and evaluation planning across brain activity, muscle activity, inertial sensing and ground-force measurements.
 
-**MSc Cybersecurity Technology**, Canterbury Christ Church University · expected 2026
+**MSc Cybersecurity Technology (with Distinction)**, Canterbury Christ Church University · awarded November 2026
 
 **BEng Computer Science and Technology**, Changzhou University · CGPA 4.6/5.0 (93%)
 Jiangsu Province Scholarship · Jiangsu Outstanding International Student Scholarship · Dean's List across four semesters · Lean Six Sigma Yellow Belt

@@ -4,6 +4,9 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--5904--9477-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-5904-9477)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdur%20Rahman%20Siam-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdur-rahman-siam-86a705353)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=3IRGku4AAAAJ)
+[![Instagram](https://img.shields.io/badge/Instagram-siamabdurrahman-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/siamabdurrahman)
+[![Facebook](https://img.shields.io/badge/Facebook-Profile-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/Sultan.Murad.04/)
 [![Open to](https://img.shields.io/badge/Open%20to-PhD%20%C2%B7%20Research%20Roles-0B1F3A?style=flat-square)](#open-to)
 [![Based at](https://img.shields.io/badge/Based%20at-Canterbury%20Christ%20Church%20University-10394F?style=flat-square)](https://www.canterbury.ac.uk)
 
@@ -75,4 +78,4 @@ Jiangsu Province Scholarship · Jiangsu Outstanding International Student Schola
 
 PhD, research-assistant and research-oriented industry roles in trustworthy AI, generative AI in healthcare, multimodal physiological sensing, intelligent rehabilitation, privacy-aware machine learning and secure IoT systems.
 
-For collaboration or research discussion, reach me on [LinkedIn](https://www.linkedin.com/in/abdur-rahman-siam-86a705353) or find my work on [ORCID](https://orcid.org/0009-0002-5904-9477).
+For collaboration or research discussion, reach me on [LinkedIn](https://www.linkedin.com/in/abdur-rahman-siam-86a705353), or find my work on [ORCID](https://orcid.org/0009-0002-5904-9477) and [Google Scholar](https://scholar.google.com/citations?hl=en&user=3IRGku4AAAAJ).
